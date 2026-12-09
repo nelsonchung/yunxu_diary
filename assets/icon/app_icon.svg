@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <clipPath id="icon-clip">
+      <rect x="0" y="0" width="1024" height="1024" rx="190" ry="190"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#icon-clip)">
+    <!-- Bottom background: Deep Sage-Slate Gray -->
+    <rect x="0" y="0" width="1024" height="1024" fill="#43544B"/>
+
+    <!-- Top diagonal band: Warm Cream Paper -->
+    <polygon points="0,0 1024,0 1024,164 0,420" fill="#F5EFE0"/>
+
+    <!-- Brand Title: YUNXU -->
+    <text
+      x="505"
+      y="238"
+      text-anchor="middle"
+      font-family="-apple-system, 'SF Pro Display', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif"
+      font-size="146"
+      font-weight="800"
+      letter-spacing="8"
+      fill="#222D26"
+      transform="rotate(-14.036, 505, 238)"
+    >YUNXU</text>
+
+    <!-- Bottom Icon: Spiral Journal + Minimal Pen -->
+    <g fill="none" stroke="#F5EFE0" stroke-width="52" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Notebook body with clean intentional gap at bottom-right for the pen -->
+      <path d="M 702,554 L 702,472 Q 702,422 652,422 L 326,422 Q 292,422 292,456 L 292,852 Q 292,886 326,886 L 444,886"/>
+      <!-- Three rounded binding rings on the left -->
+      <line x1="242" y1="534" x2="342" y2="534" stroke-width="48"/>
+      <line x1="242" y1="654" x2="342" y2="654" stroke-width="48"/>
+      <line x1="242" y1="774" x2="342" y2="774" stroke-width="48"/>
+      <!-- Subtle writing lines inside -->
+      <line x1="418" y1="548" x2="580" y2="548" stroke-width="44"/>
+      <line x1="418" y1="654" x2="526" y2="654" stroke-width="44"/>
+      <!-- Diagonal minimalist pen at bottom-right -->
+      <path d="M 618,868 L 790,696 Q 816,670 790,644 L 766,620 Q 740,594 714,620 L 542,792 L 520,890 Z" stroke-width="44"/>
+    </g>
+  </g>
+</svg>
